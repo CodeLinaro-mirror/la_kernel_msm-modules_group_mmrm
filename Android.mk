@@ -1,4 +1,4 @@
-MMRM_BLD_DIR := $(shell pwd)/vendor/qcom/opensource/mmrm-driver
+MMRM_BLD_DIR := $(shell pwd)/$(BOARD_OPENSOURCE_DIR)/mmrm-driver
 
 # Build msm-mmrm.ko
 ###########################################################
@@ -7,7 +7,7 @@ KBUILD_OPTIONS := MMRM_ROOT=$(MMRM_BLD_DIR)
 KBUILD_OPTIONS += BOARD_PLATFORM=$(TARGET_BOARD_PLATFORM)
 ###########################################################
 
-DLKM_DIR   := device/qcom/common/dlkm
+DLKM_DIR   := $(BOARD_COMMON_DIR)/dlkm
 
 LOCAL_PATH := $(call my-dir)
 
